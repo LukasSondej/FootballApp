@@ -1,6 +1,5 @@
 # Football App ⚽
 
-A full-stack web application for managing football teams, players, and matches.
 A web app for managing football teams, players and matches. Frontend in React with TanStack Router and TanStack Query, backend in Express with Prisma and PostgreSQL.
 
 **🌐 Live Demo:** [https://football-app-sondej.netlify.app](https://football-app-sondej.netlify.app/)
