@@ -23,7 +23,7 @@ app.use('/teams', teamRoutes)
 app.use((err: any, req: Request, res: Response, next: NextFunction) => {
   console.error(err.stack)
   const status = err.statusCode || 500
-  res.status(status).json({ error: err.message || 'something broke' })
+  res.status(status).json({ error: 'Something went wrong' })
 })
 
 const PORT = 3000
