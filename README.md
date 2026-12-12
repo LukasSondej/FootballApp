@@ -1,7 +1,7 @@
 # Football App ⚽
 
 A full-stack web application for managing football teams, players, and matches.
-Built as a portfolio project to demonstrate end-to-end development skills with modern web technologies.
+A web app for managing football teams, players and matches. Frontend in React with TanStack Router and TanStack Query, backend in Express with Prisma and PostgreSQL.
 
 **🌐 Live Demo:** [https://football-app-sondej.netlify.app](https://football-app-sondej.netlify.app/)
 
@@ -13,8 +13,8 @@ Built as a portfolio project to demonstrate end-to-end development skills with m
 - **Team Management** – Build teams, set their establishment year and location, assign players.
 - **Match Management** – Record matches with date, location, duration, and scores between two teams.
 - **Smart Validation** – Prevents invalid actions (e.g., a team cannot play against itself) using **Zod**.
-- **Error Handling** – Clear, user-friendly toast notifications for all error scenarios.
-- **Responsive UI** – Fully responsive design that works seamlessly on desktop and mobile.
+- **Error Handling** – Errors are shown as toast notifications.
+- **Responsive UI** – Works on desktop and mobile.
 - **Unit Testing** – Core business logic and form validation schemas are covered by unit tests using **Vitest**.
 
 ---
